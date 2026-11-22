@@ -128,3 +128,11 @@
 
 - Школа [Хекслет](https://hexly.ru/)
 - :scroll: :tv: [Организованное программирование | Кирилл Мокевнин | YT](https://www.youtube.com/@mokevnin/videos)
+
+## Алексей Кутепов \[tsoding\]
+
+- :door: https://rexim.github.io
+- https://hndmd.ru/people/tsoding
+	- _Совершенно уникальный во многом человек, который променял карьеру на то, что на самом деле мечтает делать любой настоящий программист: писать тот код, который он хочет писать._
+- https://bsky.app/profile/tsoding.bsky.social
+- https://www.linkedin.com/in/alexey-kutepov-66b45a92
