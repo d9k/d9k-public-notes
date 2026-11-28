@@ -24,12 +24,16 @@
 - :microbe: Для надёжности и корректности кода не хватает Immutable-структур данных
 - :microbe: Компилятор мало помогает с ошибками бизнес-логики и корректности кода, на каждый проект приходится искать, дорабатывать и навешивать свои кастомные линтеры.
 
-## :scroll: Go #navigator
+## :deciduous_tree: Go projects
+
+### :scroll: project #list
 
 - [awesome-go](https://github.com/avelino/awesome-go) by [avelino](https://github.com/avelino)
 	- _A curated list of awesome Go frameworks, libraries and software_
 
-## :deciduous_tree: Go projects
+- [Trending Go repositories on GitHub this month](https://github.com/trending/go?since=monthly)
+
+- [Go repos: most popular](https://github.com/search?q=language%3AGo&type=repositories&s=stars&o=desc)
 
 ### CLI tools
 
@@ -57,6 +61,16 @@
 
 - [gogs](https://github.com/gogs/gogs) by [gogs](https://github.com/gogs)
 	- _Gogs is a painless self-hosted Git service_
+
+### Online #service
+
+- [freehire](https://github.com/strelov1/freehire) by [strelov1](https://github.com/strelov1)
+	- _freehire | the open-source search engine for job seekers_
+
+### #admin
+
+- [rclone](https://github.com/rclone/rclone) by [rclone](https://github.com/rclone)
+	- _"rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files_
 
 ## :jigsaw: Go #lib<span>&hairsp;s</span>
 
