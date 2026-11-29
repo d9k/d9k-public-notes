@@ -972,3 +972,22 @@ https://youtube.com/watch?v=AzeywaySHTw
   - должен работать с windows 98
   - оч. маленький размер
   - поддерживает skills и agent.md
+
+# Every AI Company Right Now / Thechrisbarnett / YT, 2026.11
+
+https://youtube.com/watch?v=3dHVw0X5O34
+
+- 3:50 The beginning of the end?
+- 4:10 Decompiling and reconstructing was one of the hardest engineering tasks.
+- 5:00 Companies will go bankrupt not to mention 20 years old government infrastructure
+- 5:20 Banks will hold transactions and freeze assets
+
+## Comments
+
+d9k: Expecting cybersecurity engineers 400% hire increase in 2027
+
+# Adobe Photoshop запретили из-за ИИ #нейросети / Миша Ларченко / YT, 2026
+
+https://youtube.com/watch?v=eY_pWlShMj8
+
+Пометка "контент от ИИ" после правок ИИ-инструментами. Многие компании запрещают обновлять старые версии Photoshop.
