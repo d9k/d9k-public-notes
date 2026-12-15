@@ -114,3 +114,15 @@ https://youtube.com/watch?v=9uW6B9LPntY
 4:00 JS now runs servers, phones, databases and spacecraft [SpaceX revolutionized aerospace by using JavaScript and Chromium to power the touchscreen interfaces inside their Crew Dragon spacecraft].
 4:40 In 2020 the world was beautiful and perfect. But the Asteroid hit. Someone says: What if we can get statistics to write code? At first it's autocomplete, then linters, refactors, then functions, then entire fullstack application.
 5:05 Programming is dead? But typing code was never the job. The job was thinking.
+
+## 🗣️️ Опросник, 2026
+
+Какие языки тебе нравятся и почему?
+
+Какой язык ты бы использовал...
+- для системного скриптинга?
+- для написания web-сервиса?
+- для CLI-приложения?
+- для компьютерной игры?
+- для решения олимпиадных задач?
+- для программирования на embedded-устройствах?
