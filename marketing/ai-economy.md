@@ -1035,5 +1035,229 @@ https://youtube.com/watch?v=V3N5ZU8emmQ
 - 7:30 2026.05, Финк: "Контракты (фьючерсы) на вычислительные мощности станут новым полноценным активом для инвесторов"
 - 7:50 2026.08 NVidia планирует привлечь полтриллиона инвестиций от Blackrock и других финансовых платформ.
 - 12:00 Финк предлагает продать долги ИИ-датацентров страховщикам
-- 12:40 Пенсионные фонды: 10 трлн. долларов. 
+- 12:40 Пенсионные фонды: 10 трлн. долларов.
   - 2026.08 Трамп разрешил пенсионным фондам вкладываться в ИИ
+
+# Now Prepare for the Token Rug Pull / Kiraa / YT, 2026
+
+https://youtube.com/watch?v=hBFbRNRYJZo
+
+- (Σ) Токены скоро подорожают раз в 10. Приложения выигрывают у ИИ при повседневном использовании.
+
+🤖 DeepSeek:
+
+- 00:00–00:50. Anthropic вышла на Nasdaq, привлекла 81 миллиард долларов при оценке в 3,5 триллиона (или 1,5 триллиона с полным разводнением*). Ещё в 2024-м компания стоила 18 миллиардов, а шесть лет назад её вообще не было. Мнение автора: розничным инвесторам вручили дымящуюся кучу, чтобы горстка богатых смогла выйти.
+- 00:50–02:00. Суть обдиралова: компании жгли деньги в невиданных масштабах, сильно занижая цену на токены, чтобы захватить рынок. IPO позади — значит, цены скоро изменятся. Ты не можешь позволить Claude управлять твоим бизнесом. Ты просто не знаешь, сколько это будет стоить завтра.
+- 02:00–03:00. Насколько больно: я думаю не о плюс 10 или 20 процентах, а о 3, 10, 50 разах. Сначала отменят подписки и переведут на оплату по токенам. Потом поднимут цену за токены и заставят тратить их больше. Им придётся это сделать.
+- 03:00–04:00. Решение: приложения, а не агенты. Хватит использовать агентов для процессов. Агенты всё портят, стоят денег и в итоге обойдутся дороже, чем экономят. Нужно использовать ИИ, чтобы написать приложение один раз. И тогда ни токенов, ни API-ключа, ни повышений цен, которые Anthropic может тебе навязать.
+- 04:00–06:00. Первая. Приложения работают на фиксированной логике: скомпилированный бинарник ведёт себя на 100 процентов предсказуемо. Агент выдумывает, что делать, на ходу, с ошибкой 5–25 процентов.
+- 06:00–08:00: Приложения можно тестировать и проверять: поведение агента может измениться от обновления модели, правки промпта или других входных данных.
+- 08:00–09:00.У приложений гораздо меньше поверхность атаки: агент может прочитать недоверенный текст и быть манипулирован через prompt injection. LLM крайне опасны, опаснее, чем мы думаем.
+  - Приложения работают везде, включая офлайн: не нужны ни сеть, ни API-ключ, данные часто не покидают устройство.
+- 09:00–10:00. Приложение легко масштабируются железом: удвоил использование — добавил железо. У агента удвоил использование — удвоил счёт за токены.
+
+## \* - Что такое полное разводнение?
+
+🤖 DeepSeek:
+
+* — fully diluted basis — с учётом полного размытия:
+когда при расчёте стоимости компании учитывают все возможные акции, которые могут появиться в будущем — опционы сотрудников, конвертируемые облигации, варранты и прочие «скрытые» бумаги. То есть считают так, будто все эти потенциальные акции уже выпущены.
+- Простая оценка (по текущим акциям) — одна цифра.
+- Разводнённая оценка (fully diluted) — цифра больше, потому что делят на большее число акций (или считают общую стоимость с учётом всех будущих акций).
+
+# Why Sam Altman thinks ai will come like renaissanse not industrial revolution? , 2026.12
+
+🤖 GoogleAI:
+
+Sam Altman has been leaning toward a new Renaissance rather than another Industrial Revolution because he sees AI expanding human creativity and agency instead of turning people into cogs in a giant machine. At the same time, he has pointed to both historical eras—and warned about the downsides of getting the balance wrong.
+
+- Everyone as a polymath: The Industrial Revolution pushed heavy specialization, whereas Altman argues AI lets individuals tackle broad problems, combine ideas across fields, and build things that used to take massive time, money, or specialized training.
+- Societal reorganization and discovery: In remarks and interviews (including an a16z podcast appearance), Altman described the Renaissance as a broader shift in how people understood their own potential, paired with bursts of science, new knowledge, and cross-disciplinary creativity.
+
+# AI Won't Make Us Rich (According to a Nobel Economist) / Late Stage / YT, 2026
+
+- https://youtube.com/watch?v=_Pb60QyPj5Y
+- https://vkvideo.ru/video-222934264_456239033
+
+## Вывод
+
+Люди сохранят* свои доходы!
+
+(* - в случае, если СуперИнтеллект не станет уничтожать человечество, трансгуманизм будет запрещён, не будет масштабных затяжных войн и вы будете своевременно переходить в оставшиеся и новые профессии)
+
+...считают три известных экономиста
+
+- Квартеты играют Бетховена более 200 лет. Ценители всё ещё предпочитают живую классическую музыку и для исполения всё ещё нужны 4 человека и 40 минут.
+- Музыканты не стали продуктивнее, но билеты на концерты подорожали. Объяснение: работникам других профессий платят больше, так что организаторам концертов приходится платить конкурентную зарплату.
+- Весь 20 век, несмотря на отстутствие войн и постоянно внедряемые изобретения, экономика США росла без ускорения, в среднем на 2% в год. 2/3 капитала оставались в руках рабочих
+- Работа с людьми: Живые музыканты, медсёстры, психологи, разрешающие конфликтные ситуаций - всегда будут востребованы
+- Наблюдения бывалых робототехников: автоматизировать первые 90% рабочих задач относительно легко. Автоматизировать последний дрянной процент сложных задач мучительно сложно. Полная автоматизация растянется на десятилетия
+- Узкое место: испытания новых технологий. С ИИ можем дойти до изобретения сотен тысяч лекарственных препаратов или типов двигателей в год, но их нужно испытывать годами перед массовым производством
+- В будущем, когда всё будет автоматизировано, для людей всегда останется работа в науке: всегда будут нужны испытуемые и лаборанты, чтобы физически проверять новые товары и изобретения в деле. (Вспомним Half Life, Portal, SCP Foundation)
+
+## Summary
+
+- 1:20 Economics nobel prize winner Philippe Aghion teamed up with Benjamin F. Jones, Charles I. Jones
+- 1:35 Artificial Intelligence and economic growth paper
+- 1:45 Tested AI & superintelligence in 200 years simulation.
+- Machines can automate 99% of jobs but human workers always take home 2/3 of all income
+- 2:00 If AI does breakthrough too fast it will wipe out profits so quickly companies will stop building altogether.
+- 2:45 David Autor, economist: Traditional software can automate only routine tasks governed by explicit step-by-step rules.
+- 3:35 1998, Joseph Zeira, economist. Imagine 10 steps process.
+- 4:10 ...If machine do 3/10 steps machine owners take ~30% income.
+- 4:45 ...Machines can build more machines, exponential economic growth.
+- 5:00 ...But it don't happen
+- 5:20 Despite new inventions whole 20th century economic growth was steady ~2%/year and capital share stayed ~1/3 leaving workers ~2/3
+- 6:00 New jobs appeared just as fast
+	- 2016 Daron Acemoglu, Pascual Restrepo
+- 6:15 What if general-purpose AI automate cognitive work faster than humans can invent new professions pushing the automated share of tasks to 80%, to 99%?
+- 6:50 1967 William Baumol, economist: Baumol's cost disease paradox.
+- 7:05 1826 Quartet plays Bethoveen. 2026 - still needed 4 people and 40 minutes.
+- 8:00 Musicians didn't become more productive but concert tickets cost more.
+- 8:20 Why? Because other jobs pay more and concert organizers have to pay competitive salary.
+- 9:00 Physical goods like TV, clothing, grain gets dirt cheap.
+- 9:30 Agriculture inventions in 20th century but agriculture share in US economy fallen more than 10 times
+- 9:45 When automation makes economy sector hyper-productive it's goods become dirt cheap
+- 10:00 Aghion, James & James take Baumol's insight and plug it straight into Zira's 10-step checklist
+- 11:00 When machines will automate tasks them become cheaper.
+- 11:30 Human-workers will become hyper-concentrated where they matter most.
+- 12:00 Simulation: 99.9% jobs automated, human workers still take home 2/3 capital.
+- 12:40 Simulation 2: faster innovations: machine gets too cheap, their share of economy collapses
+- 13:15 Simulation 3: 30 years periods of very fast then stale innovations: GDP falls without innovations. Machine owners capital melts during periods without innovation.
+- 14:00 Idea production function
+- 15:40 1995 Charles Jones: because new ideas gets harder to find steady GDP growth require more people involved in science
+- 18:00 2000s, futurist Ray Kurzweil circled year 2045 on a calendar as singularity year.
+- Only if 100% human jobs automated
+- 18:50 "Runaway train", acceleration of economy growth, more percents every year.
+- 19:30 "Vertical wall"
+- 20:45 Paul Romer: idea can be copied infinitely for free. Ideas are nonrival.
+- 21:40 SuperAI may double useful knowledge in less timespan over and over again.
+- 26:00 Robotics observations: automating the first 90% of jobs are reletively easy. Automating messy last 1% is brutal.
+- 26:00 Innovations speed up only happens if new discoveries makes next discoveries easier.
+- 27:00 Charles Jones, Stanford: it's getting much harder to make new breakthroughs
+- 27:30 Now 18x more scientists try to break computer chips limit than in 1970s
+- 27:50 Human brains runs out of bandwidth. 30 years to study just to be competent to join breakthrough physical experiments. AI may help with that.
+- 28:20 What if humanity already caught easy fish?
+- 28:45 Sharpest line in entire paper of 3 economists: "AI may resolve the problem with a fisherman but it wouldn't change what is in the pond"
+- 29:00 Self-improvement limit: making itself smarter may become harder each generation
+- 29:20 Physical reality limits.
+- 29:50 Carnot engine efficiency limit.
+- 31:45 Capitalism have spend billions of dollars to turn breakthrough invention into profit
+- 32:00 If innovations happen too often investors wouldn't risk their money if product becomes obsolete on arrival
+- 32:45 AI breaks the patents systems and pushes companies into total secrecy.
+- 33:00 Now competitors can feed your patent to AI, reverse engineer it and find workarounds in weeks.
+- 33:45 AI will split the people into rich frontier nation and permanent laggards
+- 34:15 Poorer countries which can't borrow money to build superAI will be locked out. Their engineers will be occupied trying to absorb yesterday's technologies by hand.
+- 34:35 Goldilocks zone. AI innovations pressure competitors to adapt innovations faster just not to loose.
+- 35:00 Large digital monopolies. Small innovators give up. Once a platforms owns a network and hoards the user data it turns into a digital tollbooth - charging steep fees to every small business and worker operating on its turf.
+- 37:00 В инновационных компаниях люди с высокими навыками получают чуть больше, люди со средними - больше, а с низкими - заметно больше.
+- 38:20 Even technician in innovative company have to absorb complex details about the projects and gets irreplaceable. Many high-skilled workers want to work in innovative companies too so they don't get much salary increase.
+- 39:20 1990-2020: Workers share of income shrunk across almost every major industry: farming, construction, motor vehicles, telecoms. Except human-heavy services like hospitals & schools.
+- 41:20 Summary: whatever becomes abundant becomes cheap. Whatever stays scarce gets the money.
+- 41:30 Trusted human judgement.
+
+
+## Перевод
+
+- 1:20 Нобелевский лауреат Philippe Aghion в соавторстве с Benjamin F. Jones и Charles I. Jones
+- 1:35 Статья об искусственном интеллекте и экономическом росте
+- 1:45 Проверили ИИ и сверхинтеллект в симуляции на 200 лет.
+- Машины могут автоматизировать 99% рабочих мест, но работники-люди забирают домой 2/3 всего дохода
+- 2:00 Если ИИ произведёт прорывное изобретение слишком быстро, это так быстро уничтожит прибыль, что компании вообще перестанут строить.
+- 2:45 David Autor, экономист: традиционное программное обеспечение может автоматизировать только рутинные задачи, управляемые явными пошаговыми правилами.
+- 3:35 1998, Joseph Zeira, экономист. Представьте процесс из 10 шагов.
+- 4:10 ...Если машина выполняет 3/10 шагов, капиталисты, владеющие машинами, получат ~30% дохода.
+- 4:45 ...Машины могут производить больше машин, экспоненциальный экономический рост.
+- 5:00 ...Но этого не происходит
+- 5:20 Новые изобретения не ускорили экономический рост. Весь XX век он составлял стабильные 2%/год, а доля капитала держалась на уровне ~1/3, оставляя работникам ~2/3
+- 6:00 Новые рабочие места появлялись так же быстро
+	- 2016 Daron Acemoglu, Pascual Restrepo
+- 6:15 Что произойдёт, если универсальный ИИ начнёт автоматизировать когнитивную работу быстрее, чем люди успевают придумывать новые профессии, и доля автоматизированных задач вырастет до 80%, а затем до 99%?
+- 6:50 1967 William Baumol, экономист: парадокс болезни Баумола (Baumol's cost disease).
+- 7:05 1826 Квартеты играют Бетховена. 2026 — всё ещё нужны 4 человека и 40 минут.
+- 8:00 Музыканты не стали продуктивнее, но билеты на концерт подорожали.
+- 8:20 Объяснение: другие профессии платят больше, и организаторам концертов приходится платить конкурентную зарплату.
+- 9:00 Физические товары, такие как телевизоры, одежда, зерно, становятся радикально дешёвыми.
+- 9:30 Изобретения в сфере агрокультуры не увеличили долю сельского хозяйства в XX веке, она упала в экономике США более чем в 10 раз
+- 9:45 Когда автоматизация делает сектор экономики сверхпродуктивным, его товары становятся радикально дешёвыми
+- 10:00 Aghion, James и James берут идею Baumol и вставляют её прямо в чек-лист Zeira из 10 шагов
+- 11:00 Когда машины автоматизируют задачи, выполнение этих задач обесценивается.
+- 11:30 Работники-люди перейдут туда, где они важнее всего.
+- 12:00 Симуляция: 99,9% рабочих мест автоматизированы, работники-люди всё равно забирают домой 2/3 капитала.
+- 12:40 Симуляция 2: более быстрые инновации: машины становятся слишком дешёвыми, их доля в экономике обрушивается
+- 13:15 Симуляция 3: 30-летние периоды очень быстрых, затем застойных инноваций: ВВП падает без инноваций. Капитал владельцев машин тает в периоды без инноваций.
+- 14:00 Функция производства идей
+- 15:40 1995 Charles Jones: поскольку новые идеи находить всё труднее, устойчивый рост ВВП требует большего числа людей, занятых в науке
+- 18:00 2000-е, футуролог Ray Kurzweil обвёл 2045 год на календаре как год сингулярности.
+- Только если 100% человеческих рабочих мест автоматизированы
+- 18:50 «Несущийся поезд инноваций», ускорение экономического роста, всё больше процентов каждый год.
+- 19:30 «Вертикальная стена инноваций»
+- 20:45 Paul Romer: идею можно бесконечно копировать бесплатно. Идеи неконкурентны.
+- 21:40 СверхИИ сможет удваивать полезные знания за всё меньший промежуток времени.
+- 26:00 Наблюдения бывалых робототехников: автоматизировать первые 90% рабочих задач относительно легко. Автоматизировать последний дрянной процент сложных задач мучительно сложно.
+- 26:00 Ускорение инноваций происходит только если новые открытия упрощают следующие открытия.
+- 27:00 Charles Jones, Stanford: делать новые прорывы становится гораздо труднее
+- 27:30 Сейчас в 18 раз больше учёных пытаются преодолеть предел мощности компьютерных чипов, чем в 1970-х
+- 27:50 У человеческих мозгов заканчивается пропускная способность. 30 лет учёбы только чтобы быть компетентным для участия в прорывных физических экспериментах. ИИ может помочь с этим.
+- 28:20 А что, если человечество уже переловило всю "легкую рыбу"?
+- 28:45 Самая резкая строчка во всей статье трёх экономистов: «ИИ может решить проблему с рыбаком, но он не изменит то, что находится в пруду»
+- 29:00 Предел самоулучшения: делать себя умнее может становиться труднее с каждым поколением
+- 29:20 Ограничения физической реальности.
+- 29:50 Предел эффективности двигателя, открытый Карно.
+- 31:45 Капитализм вынужден тратить миллиарды долларов, чтобы превратить прорывное изобретение в прибыль
+- 32:00 Если инновации происходят слишком быстро, инвесторы не будут рисковать деньгами, если продукт устаревает к моменту выхода
+- 32:45 ИИ разрушает патентную систему и подталкивает компании к тотальной секретности.
+- 33:00 Теперь конкуренты могут скормить ваш патент ИИ, провести реверс-инжиниринг и найти незасуживаемые обходные решения за недели.
+- 33:45 ИИ расколет человечество на передовые страны и тех, кто навсегда останется позади
+- 34:15 Бедные страны не смогут занять на постройку своих датацентров и их инженеры будут постоянно заняты попытками вручную постичь вчерашние технологии.
+- 34:35 Goldilocks zone. Давление инноваций в ИИ заставляет конкурентов быстрее адаптировать инновации, чтобы просто не проиграть.
+- 35:00 Крупные цифровые монополии. Мелкие инноваторы сдаются. Как только платформа захватывает сеть и накапливает пользовательские данные, она превращается в аналог пункта взимания платы на автомагистрали — собирая высокие сборы с каждого малого бизнеса и работника, действующего на её территории.
+- 37:00 В инновационных компаниях люди с высокими навыками зарабатывают чуть больше, люди со средними — больше, а с низкими — заметно больше.
+- 38:20 Даже технический специалист в инновационной компании вынужден вникать в сложные детали проектов и становится незаменимым. Многие высококвалифицированные работники тоже хотят работать в инновационных компаниях, поэтому их зарплаты от перехода в такую компанию растут не так сильно.
+- 39:20 1990–2020: доля работников в распределении доходов сократилась почти во всех крупных отраслях: сельское хозяйство, строительство, автомобилестроение, телеком. Кроме трудоёмких услуг вроде частных клиник и ВУЗов.
+- 41:20 Резюме: когда что-то становится изобильным, оно дешевеет. Если что-то в дефиците, оно собирает деньги.
+- 41:30 Люди, вызывающие доверие своими суждениями.
+
+## Comments
+
+d9k: 1:50, 32:00 "If AI does breakthrough too fast it will wipe out profits so quickly companies will stop building altogether" - that would be the best time for communism resurrection. It's best to cover economic shortcomings with surpluses.
+
+# The Trace Act Is a Blank Bill For Halting Local AI / Elodine / YT, 2026
+
+https://youtube.com/watch?v=8Y7Fhr9OEVM
+
+The Trace Act Is a Blank Bill For Halting Local AI / Elodine
+
+🤖 DeepSeek:
+- 00:00–01:20 — Автор откладывает декабрьскую серию о локальных моделях ради экстренного выпуска про TRACE Act. Это старый законопроект с новым лицом, с двухпартийной поддержкой, и в текущей формулировке он «немного катастрофа». Автор говорит, что текст написан на уровне средней школы: орфографические ошибки, логические дыры, проблемы с грамматикой.
+- 01:20–02:15 — Суть законопроекта: сайты вроде Hugging Face и GitHub должны идентифицировать всех, кто загружает или скачивает ИИ-модели из Китая и других «враждебных стран», а также всё, что на этих моделях построено. Собираются имя, страна, аффилиация, подтверждённый email, телефон, лог IP-адреса, название и происхождение модели, время.
+- 02:15–03:15 — Закон не касается hosted AI: если вы отправляете промпты на чужой сервер, TRACE вас не трогает. Но скачивание модели на свою машину гарантирует сбор персональных данных. Главный пробел: размерный порог, который определяет, какие модели подпадают под закон, оставлен пустым. Commerce Department решит это позже и сможет менять каждый год через офис OICTS.
+- 03:15–04:15 — На данный момент у законопроекта один со-спонсор, нет назначенных слушаний, и 3 января он слетает с повестки, когда заканчивается срок Конгресса. Автор представляется бывшим преподавателем для людей из DC, которые пишут такие законопроекты, и обещает «оценить их работу».
+- 04:15–05:15 — Главный спонсор: представитель Josh Gottheimer, демократ из Нью-Джерси, бывший генеральный менеджер Microsoft по корпоративной стратегии. Его последняя финансовая декларация показывает акции и опционы Microsoft на сумму от 8 до 37 млн долларов на конец 2025 года. Со-спонсор: республиканец John Moolenaar из Мичигана, председатель специального комитета Палаты по Китаю.
+// . . . . .
+- 12:30–14:00 — Safe harbor по TRACE означает, что платформа не наказывается за приём ложной информации, если верила, что она настоящая. Пользователи штрафуются до 10 000 долларов за заведомо ложные сведения. Пример: взять LLaMA, изменить один вес, переименовать в «Model Unicorn Farts 30 billion parameters» — по TRACE это считается производной моделью. Но платформы не обязаны проверять происхождение моделей и сверять каждый вес. Coverage включается только если загружающий сам признался, кто-то подал жалобу или model card самоотчиталась. Честность логируется, а лжецы проскакивают.
+// . . . . .
+- 15:30–17:00 — Закон упускает реальное злоупотребление ИИ. Голосовой клонинг-фрод не входит в covered use, хотя китайская text-to-speech модель Qwen — очевидный кандидат в инструменты злоумышленника. Закон не отвечает прямо, считается ли text-to-speech модель foundational, поэтому всё остаётся в правовой серой зоне.
+// . . . . .
+- 21:30–23:00 — Автор вспоминает свой прошлый эпизод, где он связывал регулирование ИИ с пожаром на фабрике Triangle Shirtwaist. Он не против разумных правил, но TRACE — это security theater, тактика запугивания, которая толкает людей к Китаю и не достигает цели. В выигрыше только те, кто набивает портфели и готовится к политической игре вдолгую.
+- 23:00–24:30 — Open Intelligence Foundation опубликовал открытое письмо с призывом к Конгрессу отклонить TRACE в текущем виде. Его подписали уважаемые люди, так что это не просто хоббисты кричат в пустоту. Автор предлагает лучшие варианты: сканирование malware на model hubs, стандарты хешей и происхождения моделей, designate конкретных опасных моделей с due process, а также sunset clause, чтобы закон должен был доказать свою эффективность.
+- 24:30–конец — Итоговая оценка: C за намерение, F за исполнение и incomplete за единственное число, которого нет во всём законопроекте — размерный лимит оставлен пустым до решения Commerce Department. Автор говорит, что закон, скорее всего, будут проталкивать активнее в следующие годы: демократы возьмут Палату в январе, а Gottheimer поможет возглавить AI-комиссию. Он напоминает, что политическая позиция «против ИИ» или «против локальных моделей»
+
+# If AI Is So Good, Where Are All the New Products? / Chris Hawkes / YT, 2026
+
+https://youtube.com/watch?v=HyVdEPeCej8
+
+- Tons of new AI-generated software, games, books, images, social media posts. No innovation
+- 1:50 Flooded with AI products ads on email. 95% of them AI productivity products or harnesses.
+- 2:00 Stanford: 88% of Fortune 500 using AI but see no productivity increase.
+- 2:30 We can produce N times more now but not getting N times demand.
+- 3:00 Consumers don't have N times time to try your games/apps and N times money to buy them.
+- 4:20 Most people who didn't need product couple years ago don't need product now event
+- 4:50 Meshy, Trallis, Honey 3D modelling AI still producing trash.
+- 5:30 But people tried to sell these low-quality AI-generated assets on 3rd party platforms
+- 5:50 AI assistance lowered the demand in 3D assets and reduced their price.
+- 6:30 We still need people who truly experts in something. You can't build quality products with AI without expertise.
+- 7:45 AI have no much sense in what is funny or good.
+- 10:00 Maybe next year we will see AI-made products?
+- 11:30 The most people are just reinventing the wheel.
+- 12:00 Innovations research you can't do at your basement: Space engineering, medical devices...
