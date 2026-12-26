@@ -528,13 +528,13 @@ Pledge (обещание)
 - Иметь баги
 - Исчезнуть из репозитория
 
-# Почему все пишут на GO? / AvitoTech / YT shorts, 2025
+## Почему все пишут на GO? / AvitoTech / YT shorts, 2025
 
 https://youtube.com/watch?v=JRsrp1-B-5I
 
 Go прост до такого безобразия, что именно эта простота вызывает сложности.
 
-# Golang CPU requirements
+## Golang CPU requirements
 
 🤖 GoogleAI, 2026:
 
@@ -548,7 +548,7 @@ Go has very minimal baseline CPU hardware requirements, running on almost any 32
 
 - ARM: Supports ARMv5 (with software floating point) up to modern ARMv7 and 64-bit ARM (ARM64/AArch64) cores.
 
-# I Tested 8 Programming Languages on a Server / Arjay McCandless / YT, 2026
+## I Tested 8 Programming Languages on a Server / Arjay McCandless / YT, 2026
 
 https://youtube.com/watch?v=sQXFhh_PiG4
 
@@ -557,3 +557,27 @@ https://youtube.com/watch?v=sQXFhh_PiG4
 12:00 SQLite: но network/socket round-trip (library inside application)
 12:15 SQLite Write-ahead mode. Doubled users througput compared to PostgreSQL!
 13:30 Alternative: Move DB to separate host?
+
+## 🗣️️ Мнение про Golang и переходы между языками программирования / d9k, 2026.11
+
+Обычно из Rust переходят в Golang, чтобы быстро писать прототипы, не продумывая время жизни переменных, архитектуру и т. д.
+G
+Из Golang переходят в Rust когда хотят, чтобы из коробки их код мог работать со сложными кейсами на все случаи жизни. У обоих языков хорошая стандартная библиотека, но corner-case'ы Rust из коробки лучше обрабатывает.
+
+Философия Golang - простота и скорость компиляции. И горутины с каналами - самые быстрые примитивы для параллельного программирования под нагрузками.
+
+Философия Rust - избыточность, продуманность и полная поддержка низкоуровневого программирования.
+
+## 🗣️️ Мнение про то, что стоит разрабатывать на Golang
+
+...консольные утилиты тоже, Docker на Golang.
+
+не подходит для тяжёлых вычислений (компилятор быстрый за счёт простоты, поэтому не применяет многие оптимизации) и realtime (из-за сборщика мусора, хоть сборщик мусора самый быстрый из всех языков со сборщиком мусора)
+
+вообще не подходит для написания драйверов, ядра операционных систем, вирусов, то есть что-то совсем низкоуровневое
+
+## 🗣️️ Мнение про Golang в #AI
+
+Я новичок, но хочу сказать, что Golang офигенен для работы с ИИ, т. к. очень быстрая компиляция.
+
+Т. е. ИИ быстро ошибся - быстро поправил.
